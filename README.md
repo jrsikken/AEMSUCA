@@ -5,4 +5,5 @@ I sell this board on Tindie. https://www.tindie.com/products/jaspersikken/solar-
 
 This project is on Hackaday https://hackaday.io/project/160470/
 
-<img src="https://cdn.tindiemedia.com/images/resize/0zz-lJM-GDi_0ixe9AURenk6aFk=/p/full-fit-in/2336x1752/i/20561/products/2020-12-26T20%3A21%3A24.657Z-2020-12-24%2021.34.29.jpg?1608985323">
+<img src="https://img.tindie.com/images/resize/HE1jvcYzSVKHugcSkOGefHGRDYw=/p/full-fit-in/2336x1752/i/20561/products/2026-12-19T16:21:35.100Z-20261219_172235_1.jpg?1797668657">
+
